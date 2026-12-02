@@ -39,9 +39,11 @@
 
 ## Output
 ### MechAnalyzer Graph 
-![MechAnalyzer](MechAnalyzer.png)
+<img width="1920" height="1201" alt="MechAnalyzer" src="https://github.com/user-attachments/assets/d2ec955e-9ff5-4dce-8048-560582d0c9c8" />
+
 ### VAD, IC and SFA module
-![VAD, IC and SFA module](<VAD, IC and SFA module.png>)
+<img width="1921" height="1201" alt="VAD, IC and SFA module" src="https://github.com/user-attachments/assets/937d4c37-8eec-4964-addb-ec757881f9f8" />
+
 ### Name: **DEVASURYA M**
 ### Register Number: **212225230048**
 
